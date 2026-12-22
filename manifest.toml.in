@@ -19,6 +19,8 @@ legacy_product_codes = [
     { value = "55A81174-4234-4E81-9EFE-88175952CD70", kind = "nsis" },
     { value = "A9726CC0-EB2D-4C93-B2F1-9EA8276F3818", kind = "nsis" }
 ]
+extra_locales = { crk-Latn = "crk" }
+
 [package.speller]
 name = "@GLANGUAGE@"
 version = "@SPELLERVERSION@"
