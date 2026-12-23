@@ -21,6 +21,9 @@ legacy_product_codes = [
 ]
 extra_locales = { crk-Latn = "crk" }
 
+[package]
+license = "AGPL-3.0-only"
+
 [package.speller]
 name = "Plains Cree"
 version = "0.1.1"
